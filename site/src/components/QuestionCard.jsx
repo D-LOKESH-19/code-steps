@@ -8,7 +8,6 @@ export default function QuestionCard({ q }) {
       <div className="qtop">
         <span className="qnum">{q.number}</span>
         <span className={`level ${q.level}`}>{q.level === "easy" ? "Easy" : "Medium"}</span>
-        {q.assumed && <span className="badge small-badge">Assumed version</span>}
         {learnt && <span className="tick" aria-label="Learnt">✓ Learnt</span>}
       </div>
       <h3>{q.title}</h3>

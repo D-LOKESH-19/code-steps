@@ -75,7 +75,6 @@ export default function LessonPage() {
       <header className="lesson-head">
         <p className="crumb">{q.site === "leetcode" ? "LeetCode" : "HackerRank"} · {q.level === "easy" ? "Easy" : "Medium"} · No. {q.number}</p>
         <h1>{q.title}</h1>
-        {q.assumed && <span className="badge">Assumed version</span>}
       </header>
 
       <PracticeNote assumed={q.assumed} />
