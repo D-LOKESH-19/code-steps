@@ -1,6 +1,7 @@
 import { Route, Routes, Navigate, useLocation } from "react-router-dom";
 import { lazy, Suspense, useEffect } from "react";
 import TopBar from "./components/TopBar.jsx";
+import Footer from "./components/Footer.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import ListPage from "./pages/ListPage.jsx";
 import LessonPage from "./pages/LessonPage.jsx";
@@ -31,6 +32,7 @@ export default function App() {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       </Suspense>
+      <Footer />
     </>
   );
 }
