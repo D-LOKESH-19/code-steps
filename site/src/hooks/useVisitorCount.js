@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { load, save } from "../lib/storage.js";
 
 // Free counter service (abacus). Change NAMESPACE only if you want to start again from zero.
-const NAMESPACE = "coding-lessons-229a4797a98a";
+const NAMESPACE = "coding-lessons-7166c29eedd3";
 const KEY = "visitors";
 const API = "https://abacus.jasoncameron.dev";
 
