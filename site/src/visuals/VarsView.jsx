@@ -8,6 +8,8 @@ import MapView from "./MapView.jsx";
 import ValueChip from "./ValueChip.jsx";
 
 const POINTER_NAMES = new Set(["i", "j", "k", "l", "r", "left", "right", "low", "high", "mid", "start"]);
+// In a linked-list lesson these names hold plain arrays (input values, answers), not chains.
+const ARRAY_NAMES = new Set(["values", "nums", "arr", "items", "tokens", "out", "res", "result", "pairs"]);
 const STACK_NAMES = new Set(["stack", "inbox", "outbox"]);
 const TREE_NAMES = new Set(["root", "node", "p", "q", "a", "b", "x", "y", "n", "first", "second", "prev", "last", "cur", "curr"]);
 const isPrim = (x) => x === null || ["number", "string", "boolean"].includes(typeof x);
@@ -18,7 +20,7 @@ const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v)
 // Decides how to draw each variable (docs/data.md). kind: "tree" | "linked" | "other", from the lesson's data structure.
 export function pickView(name, v, kind) {
   if (kind === "tree" && TREE_NAMES.has(name) && isPrimList(v) && v.length) return "tree";
-  if (kind === "linked" && isPrimList(v) && v.length) return "chain";
+  if (kind === "linked" && isPrimList(v) && v.length && !ARRAY_NAMES.has(name)) return "chain";
   if (STACK_NAMES.has(name) && Array.isArray(v)) return "stack";
   if ((name === "queue" || (name === "q" && kind !== "tree")) && Array.isArray(v)) return "queue";
   if (isPrimList(v)) return "array";

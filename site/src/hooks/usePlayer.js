@@ -3,7 +3,9 @@ import { useCallback, useEffect, useState } from "react";
 // Controls for stepping through a list of steps.
 export default function usePlayer(steps) {
   const last = Math.max(steps.length - 1, 0);
-  const [index, setIndex] = useState(0);
+  const [rawIndex, setIndex] = useState(0);
+  // When the list of steps becomes shorter (for example after Reset), never point past its end.
+  const index = Math.min(rawIndex, last);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
 

@@ -56,7 +56,7 @@ def items(t):
     t = t.strip()
     if t.startswith("[") and t.endswith("]"): t = t[1:-1]
     return [p for p in re.split(r"[,\s]+", t.strip()) if p]
-def parse(kind, text):
+def parse(kind, text, limits=None):
     if kind in ("int", "long"): return number(text.strip())
     if kind == "str": v = text
     elif kind in ("int[]", "list"): v = [number(x) for x in items(text)]
@@ -70,7 +70,8 @@ def parse(kind, text):
         if not all(isinstance(r, list) and len(r) <= 12 and all(type(x) is int and abs(x) <= 10**6 for x in r) for r in v):
             raise ValueError("each row must be a list of numbers, like [1,3]")
     else: raise ValueError("unknown input type " + kind)
-    if len(v) > SIZE[kind]: raise ValueError("too long: use at most %d" % SIZE[kind])
+    limit = (limits or {}).get(kind, SIZE[kind])
+    if len(v) > limit: raise ValueError("too long: use at most %d" % limit)
     return v
 
 # ---------- helpers used by the input rules ----------
@@ -127,7 +128,8 @@ def trace(run, values):
             o[k] = plain(v)
         return json.loads(json.dumps(o, default=str))
     def tracer(frame, event, arg):
-        if frame.f_code.co_filename != "<sol>" or frame.f_code.co_name.startswith("<"): return None
+        code = frame.f_code
+        if code.co_filename != "<sol>" or code.co_name.startswith(("<", "__")) or not code.co_flags & 1: return None  # skip class bodies and setup
         def local(f, event, arg):
             prev = last.pop(id(f), None)
             if prev is not None: prev["vars"] = snap(f)
@@ -154,7 +156,7 @@ def trace(run, values):
                     "code": code.strip(), "explain": why.strip(), "vars": s["vars"], "changed": changed})
     value = plain(result)
     if ret in ("list", "tree") and value is None: value = []
-    output = json.dumps(value, separators=(",", ":")) if complete else None
+    output = json.dumps(value, separators=(",", ":"), ensure_ascii=False) if complete else None
     return {"ok": True, "output": output, "complete": complete, "steps": out}
 
 def run_json(run_text, typed_text):
@@ -163,7 +165,7 @@ def run_json(run_text, typed_text):
     values, env = [], {}
     for field in run["inputs"]:
         name = field["name"]
-        try: v = parse(field["type"], typed.get(name, ""))
+        try: v = parse(field["type"], typed.get(name, ""), run.get("limits"))
         except ValueError as e: return json.dumps({"ok": False, "field": name, "error": "%s: %s" % (name, e)})
         values.append(v); env[name] = v
     try: good = not run["check"] or eval(run["check"], {**HELPERS, **env})

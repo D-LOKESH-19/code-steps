@@ -1,22 +1,32 @@
 import { useEffect, useState } from "react";
 
-let cache = null; // the list is small, so load it once
+const cache = {}; // each list is small, so it is loaded once per file
 
-// Loads data/index.json (the list of all questions).
-export default function useIndex() {
-  const [state, setState] = useState(cache ? { status: "ready", questions: cache } : { status: "loading", questions: [] });
+// Loads a list of questions: "index.json" (HackerRank and LeetCode) or "handson.json" (Hands-on, also has groups).
+export default function useIndex(file = "index.json") {
+  const read = (f) => (cache[f] ? { status: "ready", questions: cache[f].questions, groups: cache[f].groups } : { status: "loading", questions: [], groups: [] });
+  const [state, setState] = useState(() => read(file));
   useEffect(() => {
-    if (cache) return;
-    fetch(`${import.meta.env.BASE_URL}data/index.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error("not found");
-        return r.json();
+    if (cache[file]) {
+      setState(read(file));
+      return undefined;
+    }
+    setState(read(file));
+    let live = true;
+    const get = (f) => fetch(`${import.meta.env.BASE_URL}data/${f}`).then((r) => {
+      if (!r.ok) throw new Error("not found");
+      return r.json();
+    });
+    Promise.all([get(file), get("types.json").catch(() => ({}))])
+      .then(([d, types]) => {
+        const questions = d.questions.map((q) => ({ ...q, types: types[q.id] || [] }));
+        cache[file] = { questions, groups: d.groups || [] };
+        if (live) setState(read(file));
       })
-      .then((d) => {
-        cache = d.questions;
-        setState({ status: "ready", questions: cache });
-      })
-      .catch(() => setState({ status: "error", questions: [] }));
-  }, []);
+      .catch(() => live && setState({ status: "error", questions: [], groups: [] }));
+    return () => {
+      live = false;
+    };
+  }, [file]); // eslint-disable-line react-hooks/exhaustive-deps
   return state;
 }

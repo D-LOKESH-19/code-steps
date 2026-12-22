@@ -9,6 +9,7 @@ export default function TopBar() {
         <nav aria-label="Sites">
           <Link to="/hackerrank">HackerRank</Link>
           <Link to="/leetcode">LeetCode</Link>
+          <Link to="/handson">Hands-on</Link>
         </nav>
         {visitors !== null && (
           <span className="visitors glass" title="Students who have visited">

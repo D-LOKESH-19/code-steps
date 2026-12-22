@@ -1,0 +1,404 @@
+{
+"hackerrank-easy-01-count-elements-greater-than-previous-average": [
+"Array"
+],
+"hackerrank-easy-02-find-the-smallest-missing-positive-integer": [
+"Set",
+"Array"
+],
+"hackerrank-easy-03-validate-properly-nested-brackets": [
+"Stack",
+"String"
+],
+"hackerrank-easy-04-remove-elements-within-k-distance": [
+"Dictionary",
+"Array"
+],
+"hackerrank-easy-05-two-sum": [
+"Dictionary",
+"Array"
+],
+"hackerrank-easy-06-place-n-cameras-without-conflict-on-blocked-grid": [
+"Grid"
+],
+"hackerrank-easy-07-custom-fibonacci-sequence": [
+"Numbers"
+],
+"hackerrank-easy-08-ways-to-fill-slots-with-single-or-double-coverage": [
+"Numbers"
+],
+"hackerrank-easy-09-count-connected-components-in-network": [
+"Graph"
+],
+"hackerrank-easy-10-min-tracking-stack-implementation": [
+"Stack"
+],
+"hackerrank-easy-11-one-pass-removal-of-k-th-node-from-end": [
+"Linked List",
+"Array"
+],
+"hackerrank-easy-12-count-number-pairs": [
+"Dictionary",
+"Array"
+],
+"hackerrank-easy-13-height-of-binary-search-tree": [
+"Tree"
+],
+"hackerrank-easy-14-compare-bsts-for-equal-values-but-different-structure": [
+"Tree"
+],
+"hackerrank-easy-15-detect-cycle-in-module-dependency-graph": [
+"Graph"
+],
+"hackerrank-medium-01-merge-and-sort-intervals": [
+"Grid"
+],
+"hackerrank-medium-02-longest-arithmetic-subsequence-with-given-difference": [
+"Dictionary",
+"Array"
+],
+"hackerrank-medium-03-pivoted-search": [
+"Array"
+],
+"hackerrank-medium-04-find-peak-element-in-bitonic-array": [
+"Array"
+],
+"hackerrank-medium-05-max-unique-substring-length-in-a-session": [
+"Dictionary",
+"String"
+],
+"hackerrank-medium-06-task-scheduler-with-cooldown-and-multiple-machines": [
+"Numbers"
+],
+"hackerrank-medium-07-zero-sum-triplets-within-sliding-window": [
+"Dictionary",
+"Array"
+],
+"hackerrank-medium-08-maximize-revenue-from-video-streams-with-bandwidth-limit": [
+"DP Table"
+],
+"hackerrank-medium-09-reverse-even-indexed-nodes-and-append": [
+"Linked List",
+"Array"
+],
+"hackerrank-medium-10-longest-alternating-binary-substring-with-limited-flips": [
+"String"
+],
+"hackerrank-medium-11-find-index-combinations-with-target-weight-sum": [
+"Array"
+],
+"hackerrank-medium-12-minimum-plans-to-reach-target-bandwidth": [
+"DP Table"
+],
+"hackerrank-medium-13-longest-increasing-subsequence-length": [
+"Array"
+],
+"hackerrank-medium-14-top-k-frequent-events-with-order-preservation": [
+"Dictionary",
+"String",
+"Array"
+],
+"hackerrank-medium-15-peak-concurrent-sessions-per-user-group": [
+"Array"
+],
+"hackerrank-medium-16-queue-from-two-stacks": [
+"Stack"
+],
+"hackerrank-medium-17-shortest-path-with-processing-delays-at-nodes": [
+"Graph",
+"Heap"
+],
+"hackerrank-medium-18-min-spanning-tree-with-one-free-edge": [
+"Graph"
+],
+"handson-arrays-01-sort-0s-1s-and-2s-without-built-in-sort": [
+"Array"
+],
+"handson-arrays-02-rotate-array-to-the-right-by-k": [
+"Array"
+],
+"handson-linked-lists-09-merge-two-sorted-linked-lists": [
+"Linked List",
+"Array"
+],
+"handson-linked-lists-10-split-a-circular-linked-list-into-halves": [
+"Linked List"
+],
+"handson-linked-lists-11-pairs-with-target-sum-in-a-doubly-linked-list": [
+"Linked List",
+"Array"
+],
+"handson-maths-more-43-maximum-product-subarray": [
+"Array"
+],
+"handson-maths-more-44-prime-factorization": [
+"Numbers"
+],
+"handson-maths-more-45-choosing-a-team-combinations": [
+"Numbers"
+],
+"handson-maths-more-46-alternating-sequence": [
+"Array"
+],
+"handson-maths-more-47-prefix-sum-array": [
+"Array"
+],
+"handson-maths-more-48-merge-overlapping-intervals": [
+"Array"
+],
+"handson-maths-more-49-label-and-one-hot-encoding": [
+"Dictionary",
+"Array"
+],
+"handson-maths-more-50-count-proper-divisors": [
+"Numbers"
+],
+"handson-maths-more-51-largest-divisor-smaller-than-n": [
+"Numbers"
+],
+"handson-paradigms-26-maximum-sum-of-k-items-in-a-row": [
+"Array"
+],
+"handson-paradigms-27-smallest-window-containing-all-letters": [
+"Dictionary",
+"String"
+],
+"handson-paradigms-28-longest-subarray-with-sum-at-most-k": [
+"Array"
+],
+"handson-paradigms-29-find-all-anagram-start-positions": [
+"Dictionary",
+"String"
+],
+"handson-paradigms-30-all-pairs-with-a-target-sum-two-pointers": [
+"Array"
+],
+"handson-paradigms-31-remove-duplicates-in-place": [
+"Array"
+],
+"handson-paradigms-32-sort-0s-1s-and-2s-with-pointers": [
+"Array"
+],
+"handson-paradigms-33-pattern-search-by-brute-force": [
+"String"
+],
+"handson-paradigms-34-subset-sum-by-brute-force": [
+"Array"
+],
+"handson-paradigms-35-fractional-knapsack": [
+"Array"
+],
+"handson-paradigms-36-huffman-coding-prefix-codes": [
+"Heap",
+"Queue"
+],
+"handson-paradigms-37-maximum-subarray-by-divide-and-conquer": [
+"Array"
+],
+"handson-paradigms-38-coin-change-fewest-coins": [
+"DP Table"
+],
+"handson-paradigms-39-reverse-a-string-with-recursion": [
+"String"
+],
+"handson-paradigms-40-recursive-binary-search": [
+"Array"
+],
+"handson-paradigms-41-kmp-prefix-function": [
+"String"
+],
+"handson-paradigms-42-longest-common-subsequence-dp-table": [
+"Grid"
+],
+"handson-searching-sorting-12-search-in-a-rotated-sorted-array": [
+"Array"
+],
+"handson-searching-sorting-13-sort-strings-by-length-merge-sort": [
+"String",
+"Array"
+],
+"handson-searching-sorting-23-first-and-last-position-of-a-target": [
+"Array"
+],
+"handson-searching-sorting-24-find-a-peak-element": [
+"Array"
+],
+"handson-searching-sorting-25-cut-ropes-using-ternary-search-on-the-answer": [
+"Array"
+],
+"handson-stacks-queues-03-balanced-brackets-using-a-list": [
+"Stack",
+"Array"
+],
+"handson-stacks-queues-04-evaluate-an-rpn-expression": [
+"Stack",
+"Array"
+],
+"handson-stacks-queues-05-next-greater-element-in-a-circular-array": [
+"Stack",
+"Array"
+],
+"handson-stacks-queues-06-text-editor-undo-and-redo": [
+"Stack"
+],
+"handson-stacks-queues-07-sliding-window-maximum": [
+"Queue",
+"Array"
+],
+"handson-stacks-queues-08-round-robin-scheduler-with-circular-queue": [
+"Array"
+],
+"handson-strings-14-string-compression": [
+"String"
+],
+"handson-strings-15-email-validation-with-company-rules": [
+"String"
+],
+"handson-strings-16-extract-phone-numbers-from-text": [
+"String"
+],
+"handson-strings-17-invoice-number-validation": [
+"String"
+],
+"handson-strings-18-group-anagrams-with-accents": [
+"Dictionary",
+"Array"
+],
+"handson-strings-19-check-anagrams-with-frequency-maps": [
+"Dictionary",
+"String"
+],
+"handson-strings-20-sort-elements-by-frequency": [
+"Dictionary",
+"Array"
+],
+"handson-strings-21-count-log-event-types": [
+"Dictionary",
+"Array"
+],
+"handson-strings-22-find-product-ids-that-repeat": [
+"Dictionary",
+"Array"
+],
+"leetcode-easy-16-longest-common-prefix": [
+"String",
+"Array"
+],
+"leetcode-easy-17-remove-element": [
+"Array"
+],
+"leetcode-easy-18-search-insert-position": [
+"Array"
+],
+"leetcode-easy-19-length-of-last-word": [
+"String"
+],
+"leetcode-easy-20-climbing-stairs": [
+"Numbers"
+],
+"leetcode-easy-21-binary-tree-inorder-traversal": [
+"Tree"
+],
+"leetcode-easy-22-same-tree": [
+"Tree"
+],
+"leetcode-easy-23-symmetric-tree": [
+"Tree"
+],
+"leetcode-easy-24-binary-tree-level-order-traversal": [
+"Tree",
+"Queue"
+],
+"leetcode-easy-25-maximum-depth-of-binary-tree": [
+"Tree"
+],
+"leetcode-easy-26-convert-sorted-array-to-binary-search-tree": [
+"Tree",
+"Array"
+],
+"leetcode-easy-27-best-time-to-buy-and-sell-stock": [
+"Array"
+],
+"leetcode-easy-28-binary-tree-preorder-traversal": [
+"Tree"
+],
+"leetcode-easy-29-binary-tree-postorder-traversal": [
+"Tree"
+],
+"leetcode-easy-30-excel-sheet-column-title": [
+"String",
+"Numbers"
+],
+"leetcode-medium-19-minimum-operations-to-convert-all-elements-to-zero": [
+"Stack",
+"Array"
+],
+"leetcode-medium-20-zigzag-conversion": [
+"String",
+"Array"
+],
+"leetcode-medium-21-string-to-integer-atoi": [
+"String"
+],
+"leetcode-medium-22-container-with-most-water": [
+"Array"
+],
+"leetcode-medium-23-3sum": [
+"Array"
+],
+"leetcode-medium-24-remove-nth-node-from-end-of-list": [
+"Linked List",
+"Array"
+],
+"leetcode-medium-25-search-in-rotated-sorted-array": [
+"Array"
+],
+"leetcode-medium-26-multiply-strings": [
+"Array"
+],
+"leetcode-medium-27-jump-game-ii": [
+"Array"
+],
+"leetcode-medium-28-spiral-matrix": [
+"Grid"
+],
+"leetcode-medium-29-rotate-list": [
+"Linked List",
+"Array"
+],
+"leetcode-medium-30-unique-paths": [
+"Grid"
+],
+"leetcode-medium-31-search-in-rotated-sorted-array-ii": [
+"Array"
+],
+"leetcode-medium-32-partition-list": [
+"Linked List",
+"Array"
+],
+"leetcode-medium-33-gray-code": [
+"Numbers"
+],
+"leetcode-medium-34-restore-ip-addresses": [
+"String"
+],
+"leetcode-medium-35-interleaving-string": [
+"String",
+"DP Table"
+],
+"leetcode-medium-36-decode-ways": [
+"String"
+],
+"leetcode-medium-37-recover-binary-search-tree": [
+"Tree"
+],
+"leetcode-medium-38-validate-binary-search-tree": [
+"Tree"
+],
+"leetcode-medium-39-flatten-binary-tree-to-linked-list": [
+"Tree"
+],
+"leetcode-medium-40-sum-root-to-leaf-numbers": [
+"Tree"
+]
+}

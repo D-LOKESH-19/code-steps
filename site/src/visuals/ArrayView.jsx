@@ -33,7 +33,7 @@ export default function ArrayView({ name, values, pointers = [], flash }) {
             <div className="arr-row" style={{ gap: GAP }}>
               {values.map((v, i) => (
                 <div key={i} className={`cell ${hasPtr.has(i) ? "ptr" : ""}`} style={{ width: CELL }}>
-                  <span className="cv">{fmt(v)}</span>
+                  <span className={`cv ${fmt(v).length > 4 ? "long" : ""}`}>{fmt(v)}</span>
                   <span className="ci">{i}</span>
                 </div>
               ))}

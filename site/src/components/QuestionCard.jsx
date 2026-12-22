@@ -7,8 +7,15 @@ export default function QuestionCard({ q }) {
     <Link to={`/q/${q.id}`} className={`qcard glass ${learnt ? "learnt" : ""}`}>
       <div className="qtop">
         <span className="qnum">{q.number}</span>
-        <span className={`level ${q.level}`}>{q.level === "easy" ? "Easy" : "Medium"}</span>
+        {q.site !== "handson" && (
+          <span className={`level ${q.level}`}>{q.level === "easy" ? "Easy" : "Medium"}</span>
+        )}
         {learnt && <span className="tick" aria-label="Learnt">✓ Learnt</span>}
+        {q.types?.length > 0 && (
+          <span className="qtypes" aria-label="Problem type">
+            {q.types.map((t) => <span key={t} className={`typetag t-${t.replace(/\s/g, "").toLowerCase()}`}>{t}</span>)}
+          </span>
+        )}
       </div>
       <h3>{q.title}</h3>
       <div className="qmeta">

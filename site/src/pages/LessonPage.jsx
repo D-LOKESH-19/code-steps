@@ -12,6 +12,7 @@ import { StepBar, StepNav } from "../components/LessonStepper.jsx";
 import Md from "../lib/md.jsx";
 import { load, save } from "../lib/storage.js";
 import useIndex from "../hooks/useIndex.js";
+import { SITES } from "../components/QuestionSection.jsx";
 import { Link } from "react-router-dom";
 
 // The player and the Python runner are heavy, so they load only when step 7 opens.
@@ -34,7 +35,7 @@ export default function LessonPage() {
   const { status, data: q } = useQuestion(id);
   const [index, setIndex] = useState(0);
   const [learnt, setLearnt] = useState(false);
-  const { questions } = useIndex();
+  const { questions, groups } = useIndex(q?.site === "handson" ? "handson.json" : "index.json");
 
   useEffect(() => {
     setIndex(Math.min(load(`lesson:${id}:step`, 0), SECTIONS.length - 1));
@@ -64,6 +65,10 @@ export default function LessonPage() {
     );
 
   const section = SECTIONS[index];
+  // Hands-on has a group (and the sheet number) where the others have Easy / Medium.
+  const crumb = q.site === "handson"
+    ? `${SITES.handson.name} · ${groups.find((g) => g.key === q.group)?.title ?? q.group} · No. ${q.number}`
+    : `${SITES[q.site]?.name} · ${q.level === "easy" ? "Easy" : "Medium"} · No. ${q.number}`;
   // Previous / next question inside the same site (the list is already in order).
   const same = questions.filter((x) => x.site === q.site);
   const at = same.findIndex((x) => x.id === q.id);
@@ -71,9 +76,9 @@ export default function LessonPage() {
   const nextQ = at >= 0 && at < same.length - 1 ? same[at + 1] : null;
   return (
     <main className="page" tabIndex={-1}>
-      <Link to={`/${q.site}`} className="back">← All {q.site === "leetcode" ? "LeetCode" : "HackerRank"} questions</Link>
+      <Link to={`/${q.site}`} className="back">← All {SITES[q.site]?.name} {q.site === "handson" ? "lessons" : "questions"}</Link>
       <header className="lesson-head">
-        <p className="crumb">{q.site === "leetcode" ? "LeetCode" : "HackerRank"} · {q.level === "easy" ? "Easy" : "Medium"} · No. {q.number}</p>
+        <p className="crumb">{crumb}</p>
         <h1>{q.title}</h1>
       </header>
 

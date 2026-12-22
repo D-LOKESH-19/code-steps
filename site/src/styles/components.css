@@ -418,3 +418,18 @@ a.btn { text-decoration: none; }
 /* top bar: brand on the left, links on the right */
 .topbar { width: 100%; }
 @media (min-width: 641px) { .topbar nav { margin-left: auto; } }
+
+/* Hands-on: three site cards, and the S.No pill */
+.sitecards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.level.sheet { background: #DBEAFE; color: #1E3A8A; }
+
+/* longer text inside an array box (for example "type Hi") */
+.cv.long { font-size: .66rem; line-height: 1.1; text-align: center; padding: 0 2px; letter-spacing: -.2px; overflow-wrap: break-word; }
+
+/* problem type tags and filter */
+.qtypes { margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .3rem; }
+.typetag { font-size: .72rem; font-weight: 700; padding: .1rem .55rem; border-radius: 999px; background: #E0F2FE; color: #0C4A6E; border: 1px solid #BAE6FD; white-space: nowrap; }
+.typechips { display: flex; flex-wrap: wrap; gap: .4rem; width: 100%; }
+.typechip { font: inherit; font-size: .8rem; font-weight: 600; padding: .25rem .75rem; border-radius: 999px; border: 1px solid #BAE6FD; background: rgba(255,255,255,.7); color: #0C4A6E; cursor: pointer; }
+.typechip.on { background: var(--blue, #2563EB); border-color: var(--blue, #2563EB); color: #fff; }
+.typechip:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 2px; }
