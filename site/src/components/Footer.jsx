@@ -13,6 +13,7 @@ export default function Footer() {
           <p>
             Want a website or an app built? Connect with us. We build custom portfolios, landing pages, web applications and software, and we deliver them to you ready to use.
           </p>
+          <p>🎓 Tuitions and classes are available too. Connect with us to learn more.</p>
         </div>
         <div className="footer-services">
           <h2>What we build</h2>

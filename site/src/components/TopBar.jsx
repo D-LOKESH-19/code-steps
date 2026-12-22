@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import ConnectMenu from "./ConnectMenu.jsx";
 import useVisitorCount from "../hooks/useVisitorCount.js";
 
 export default function TopBar() {
@@ -17,6 +18,7 @@ export default function TopBar() {
             <strong>{visitors.toLocaleString()}</strong> {visitors === 1 ? "visitor" : "visitors"}
           </span>
         )}
+        <ConnectMenu />
     </header>
   );
 }
