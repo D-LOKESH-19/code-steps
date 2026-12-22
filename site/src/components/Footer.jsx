@@ -1,4 +1,4 @@
-const EMAIL = "innovixdal@gmail.com";
+const EMAIL = "dlokesh192024@gmail.com";
 const SERVICES = ["Custom portfolios", "Landing pages", "Web applications", "Software"];
 
 // Site footer: who built this site and how to contact them.
